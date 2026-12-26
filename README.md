@@ -1,12 +1,18 @@
-# Win小桥
+# Win小桥｜在 Mac 上使用只有 Windows 版的软件
 
-把可信的源码 ZIP 或 Windows 软件拖进小桥，在 Apple 芯片 Mac 上生成能双击打开的 `.app`。小桥本身无需账号、会员、密钥或中转站。
+**想用的软件只有 Windows 版，手里却只有一台 Mac？** Win小桥可以帮你尝试把它做成能双击打开的 Mac 应用（`.app`）。
+
+| 你手里有什么 | Win小桥能做什么 |
+| --- | --- |
+| 从 GitHub 下载的源码 ZIP | 检查项目能否在 Mac 上运行。对支持的项目，准备依赖并构建 Mac 桌面应用 |
+| 只有 Windows 程序或安装包（EXE、MSI） | 通过 Wine 兼容运行部分 Windows 软件，生成 Mac 启动图标。程序仍是 Windows 版 |
+| 同款软件的 EXE 和源码 ZIP | 用 EXE 核对名称、版本和启动文件，再从源码构建 Mac 应用。配对时不会运行 EXE |
+
+不确定能不能用？先勾选 **只检查，不安装**。依赖 Windows 驱动或专属系统功能的软件可能无法运行。小桥本身无需账号、会员、密钥或中转站。
 
 **[下载 Win小桥 1.4.1 在线安装包](https://github.com/Yuansongyao/WinBridge/releases/download/v1.4.1/WinBridge-1.4.1-macOS-arm64.zip)** · [查看版本说明和校验值](https://github.com/Yuansongyao/WinBridge/releases/tag/v1.4.1)
 
 需要 Apple 芯片 Mac 和 macOS 14 或更新版本。解压后保留整个文件夹，阅读安装说明，确认来源可信后双击 `安装 Win小桥.command`。安装程序会从各项目官网下载约 560 MB 组件，核对文件后安装到 `~/Applications/Win小桥.app`。已有同名应用时会停止。此版本未经过 Apple 公证。若系统拦截，请保留系统安全设置，按下方说明[从源码构建](#从源码构建)。
-
-**1.4.1 支持把同款软件的 EXE 和源码 ZIP 分两次拖入。** 先拖哪个都可以。小桥会等你放入第二个文件，或点 **单独处理**。小桥用 EXE 核对项目，从可移植的源码构建 Mac 客户端。单独处理 EXE 或 MSI 时，小桥使用 Wine 运行 Windows 版，仍可能显示 Windows 安装窗口。
 
 <img src="docs/home.png" width="470" alt="Win小桥首页，有只检查和查找 Windows 版两个选项">
 
