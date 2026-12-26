@@ -1,0 +1,14 @@
+/成品/
+/核对/
+.build*/
+*.app/
+*.zip
+*.tar.gz
+*.tar.xz
+*.whl
+*.exe
+*.msi
+*.log
+__pycache__/
+.DS_Store
+.env
